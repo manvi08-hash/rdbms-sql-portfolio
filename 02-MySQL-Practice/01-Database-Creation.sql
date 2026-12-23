@@ -1,24 +1,14 @@
 ```sql
 -- =====================================================
--- File: 01-Database-and-Table-Creation.sql
+-- File: 01-Database-Creation.sql
 -- Topic: Database and Table Creation
--- Purpose: Creating a database and defining tables
+-- Purpose: Creating tables and understanding their structure
 -- =====================================================
 
 
--- 1. Create a database
+-- 1. Create the Students table
 
-CREATE DATABASE IF NOT EXISTS CollegeDB;
-
-
--- 2. Select the database
-
-USE CollegeDB;
-
-
--- 3. Create the Students table
-
-CREATE TABLE IF NOT EXISTS Students (
+CREATE TABLE Students (
     Student_ID INT PRIMARY KEY,
     Student_Name VARCHAR(50) NOT NULL,
     Age INT,
@@ -27,36 +17,36 @@ CREATE TABLE IF NOT EXISTS Students (
 );
 
 
--- 4. Create the Courses table
+-- 2. Create the Courses table
 
-CREATE TABLE IF NOT EXISTS Courses (
+CREATE TABLE Courses (
     Course_ID VARCHAR(10) PRIMARY KEY,
     Course_Name VARCHAR(50) NOT NULL,
     Duration_Years INT
 );
 
 
--- 5. Display all available databases
-
-SHOW DATABASES;
-
-
--- 6. Display tables in the selected database
+-- 3. Display all available tables
 
 SHOW TABLES;
 
 
--- 7. View the structure of the Students table
+-- 4. View the structure of the Students table
 
 DESCRIBE Students;
 
 
--- 8. View the structure of the Courses table
+-- 5. View the structure of the Courses table
 
 DESCRIBE Courses;
 
 
--- 9. Display the complete table creation statement
+-- 6. Display the complete creation statement of Students
 
 SHOW CREATE TABLE Students;
+
+
+-- 7. Display the complete creation statement of Courses
+
+SHOW CREATE TABLE Courses;
 ```
